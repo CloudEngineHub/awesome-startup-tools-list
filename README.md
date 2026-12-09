@@ -363,6 +363,7 @@ Good for team projects
 - Animoto - https://animoto.com
 - Openshot - https://www.openshot.org
 - VEED - https://www.veed.io
+- ReelWorkshop - https://reelworkshop.com (browser compilation maker; edit/preview free; export vertical 9:16 on Starter)
 - Tavus (AI based) - https://www.tavus.io
 
 ### Stock Photos/Illustrations/Icons
